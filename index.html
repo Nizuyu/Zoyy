@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Gift For You 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       PAGE 1 — KITTY QUESTION
+  ══════════════════════════════════ -->
+  <div id="page-kitty" class="page active">
+    <div class="kitty-wrap">
+
+      <!-- SVG Kitty -->
+      <svg id="kitty" class="kitty-svg" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Tail -->
+        <path class="tail-svg" d="M 130 200 Q 170 210 175 185 Q 180 160 155 165" stroke="#e8b4c8" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+        <!-- Body -->
+        <ellipse cx="100" cy="185" rx="52" ry="38" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2"/>
+
+        <!-- Fur tufts on body -->
+        <ellipse cx="72" cy="175" rx="14" ry="10" fill="#fff8fb" stroke="#f0c0d0" stroke-width="1.5"/>
+        <ellipse cx="128" cy="175" rx="14" ry="10" fill="#fff8fb" stroke="#f0c0d0" stroke-width="1.5"/>
+
+        <!-- Paws -->
+        <ellipse cx="72" cy="210" rx="16" ry="10" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2"/>
+        <ellipse cx="128" cy="210" rx="16" ry="10" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2"/>
+        <!-- Paw toes -->
+        <ellipse cx="64" cy="213" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+        <ellipse cx="72" cy="215" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+        <ellipse cx="80" cy="213" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+        <ellipse cx="120" cy="213" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+        <ellipse cx="128" cy="215" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+        <ellipse cx="136" cy="213" rx="5" ry="4" fill="#ffe0ec" stroke="#f0c0d0" stroke-width="1"/>
+
+        <!-- Left ear -->
+        <polygon points="42,75 28,30 68,62" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="45,72 34,42 63,65" fill="#ffb3cc" opacity="0.6"/>
+
+        <!-- Right ear -->
+        <polygon points="158,75 172,30 132,62" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2" stroke-linejoin="round"/>
+        <polygon points="155,72 166,42 137,65" fill="#ffb3cc" opacity="0.6"/>
+
+        <!-- Head -->
+        <circle cx="100" cy="105" r="68" fill="#fff0f5" stroke="#f0c0d0" stroke-width="2"/>
+
+        <!-- Fluffy cheeks -->
+        <ellipse cx="44" cy="115" rx="22" ry="18" fill="#fff8fb" stroke="#f0c0d0" stroke-width="1.5"/>
+        <ellipse cx="156" cy="115" rx="22" ry="18" fill="#fff8fb" stroke="#f0c0d0" stroke-width="1.5"/>
+
+        <!-- Blush -->
+        <ellipse cx="52" cy="120" rx="16" ry="10" fill="#ffb3cc" opacity="0.35"/>
+        <ellipse cx="148" cy="120" rx="16" ry="10" fill="#ffb3cc" opacity="0.35"/>
+
+        <!-- Whiskers left -->
+        <line x1="20" y1="108" x2="72" y2="115" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="18" y1="118" x2="72" y2="120" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="22" y1="128" x2="72" y2="125" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Whiskers right -->
+        <line x1="180" y1="108" x2="128" y2="115" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="182" y1="118" x2="128" y2="120" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="178" y1="128" x2="128" y2="125" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"/>
+
+        <!-- Eyes — big round pleading -->
+        <!-- Left eye white -->
+        <circle cx="76" cy="100" r="22" fill="white" stroke="#d0a0b0" stroke-width="1.5"/>
+        <!-- Right eye white -->
+        <circle cx="124" cy="100" r="22" fill="white" stroke="#d0a0b0" stroke-width="1.5"/>
+        <!-- Left iris -->
+        <circle cx="76" cy="102" r="15" fill="#4a90d9"/>
+        <!-- Right iris -->
+        <circle cx="124" cy="102" r="15" fill="#4a90d9"/>
+        <!-- Left pupil -->
+        <circle cx="76" cy="103" r="9" fill="#1a1a2e"/>
+        <!-- Right pupil -->
+        <circle cx="124" cy="103" r="9" fill="#1a1a2e"/>
+        <!-- Eye shine 1 -->
+        <circle cx="82" cy="96" r="4" fill="white"/>
+        <circle cx="130" cy="96" r="4" fill="white"/>
+        <!-- Eye shine 2 small -->
+        <circle cx="70" cy="107" r="2" fill="white" opacity="0.7"/>
+        <circle cx="118" cy="107" r="2" fill="white" opacity="0.7"/>
+
+        <!-- Sparkle stars around eyes (pleading) -->
+        <g id="sparkles" opacity="1">
+          <text x="30" y="88" font-size="14" fill="#f7a8c4" class="sparkle">✦</text>
+          <text x="152" y="88" font-size="14" fill="#f7a8c4" class="sparkle">✦</text>
+          <text x="18" y="105" font-size="10" fill="#ffb3cc" class="sparkle">✧</text>
+          <text x="166" y="105" font-size="10" fill="#ffb3cc" class="sparkle">✧</text>
+        </g>
+
+        <!-- Tear drops (shown when sad) -->
+        <g id="tears" opacity="0">
+          <ellipse cx="68" cy="122" rx="4" ry="6" fill="#a8d8f0" opacity="0.8"/>
+          <ellipse cx="116" cy="122" rx="4" ry="6" fill="#a8d8f0" opacity="0.8"/>
+        </g>
+
+        <!-- Nose -->
+        <polygon points="100,118 95,124 105,124" fill="#e8547a"/>
+        <!-- Mouth normal -->
+        <g id="mouth-normal">
+          <path d="M 95,126 Q 100,132 105,126" stroke="#e8547a" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </g>
+        <!-- Mouth sad (hidden by default) -->
+        <g id="mouth-sad" opacity="0">
+          <path d="M 93,130 Q 100,124 107,130" stroke="#e8547a" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </g>
+        <!-- Mouth happy (hidden by default) -->
+        <g id="mouth-happy" opacity="0">
+          <path d="M 90,124 Q 100,136 110,124" stroke="#e8547a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M 90,124 Q 85,118 88,114" stroke="#e8547a" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M 110,124 Q 115,118 112,114" stroke="#e8547a" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </g>
+
+      </svg>
+
+      <div class="speech-bubble" id="speech-bubble">
+        <span id="question-text">Happy Birthday Zuii🎀</br>Do you love me? 🥺</span>
+      </div>
+
+      <div class="btn-group" id="btn-group">
+        <button class="btn-yes" id="btn-yes" onclick="clickYes()">Yes 💕</button>
+        <button class="btn-no"  id="btn-no"  onclick="clickNo()">No</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       PAGE 2 — GIFT SELECTION
+  ══════════════════════════════════ -->
+  <div id="page-gifts" class="page">
+    <div class="gifts-wrap">
+      <h1 class="gifts-title">Choose your gift 🎁</h1>
+      <p class="gifts-sub">Pick one to open...</p>
+      <div class="gift-cards">
+
+        <div class="gift-card" onclick="openGift('flowers')">
+          <div class="gift-icon">🌸</div>
+          <div class="gift-label">Flowers</div>
+          <div class="gift-desc">A bouquet just for you</div>
+        </div>
+
+        <div class="gift-card" onclick="openGift('music')">
+          <div class="gift-icon">🎵</div>
+          <div class="gift-label">Our Song</div>
+          <div class="gift-desc">Something to listen to</div>
+        </div>
+
+        <div class="gift-card" onclick="openGift('letter')">
+          <div class="gift-icon">💌</div>
+          <div class="gift-label">Love Letter</div>
+          <div class="gift-desc">Words from my heart</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       PAGE 3A — FLOWERS
+  ══════════════════════════════════ -->
+  <div id="page-flowers" class="page">
+    <div class="flower-wrap">
+      <div class="bouquet" id="bouquet">
+        <div class="flower f1">🌸</div>
+        <div class="flower f2">🌹</div>
+        <div class="flower f3">🌷</div>
+        <div class="flower f4">🌼</div>
+        <div class="flower f5">💐</div>
+        <div class="flower f6">🌺</div>
+      </div>
+      <h2 class="flower-title" id="flower-title">These are for you 🌸</h2>
+      <p class="flower-msg" id="flower-msg">Every flower reminds me of you — beautiful, delicate, and full of life.</p>
+      <button class="btn-back" onclick="goBack()">← Back to gifts</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       PAGE 3B — MUSIC
+  ══════════════════════════════════ -->
+  <div id="page-music" class="page">
+    <div class="music-wrap">
+      <div class="vinyl" id="vinyl">
+        <div class="vinyl-center">♪</div>
+      </div>
+      <h2 class="music-title-big" id="music-title-big">Our Song 🎵</h2>
+      <p class="music-msg" id="music-msg">Every time I hear this, I think of you.</p>
+      <div class="player-bar">
+        <span class="player-song" id="player-song-name">Our Song</span>
+        <button class="player-btn" id="player-btn" onclick="toggleMusic()">▶</button>
+      </div>
+      <audio id="bg-music" loop>
+        <source src="./Majboor.mp3" type="audio/mp3" />
+      </audio>
+      <button class="btn-back" onclick="goBack()">← Back to gifts</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       PAGE 3C — LETTER
+  ══════════════════════════════════ -->
+  <div id="page-letter" class="page">
+    <div class="petals" id="petals"></div>
+    <div class="letter-wrap">
+
+      <!-- Envelope intro -->
+      <div id="envelope-intro">
+        <div class="envelope" id="envelope" onclick="openEnvelope()">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body"><div class="heart-icon">💌</div></div>
+        </div>
+        <p class="tap-hint">tap to open 💌</p>
+      </div>
+
+      <!-- Letter content (hidden until opened) -->
+      <div id="letter-content" class="hidden">
+        <div class="letter-card">
+          <div class="letter-header">💌 A Letter For You</div>
+          <p class="letter-text" id="letter-text"></p>
+          <div class="letter-signature" id="letter-signature"></div>
+        </div>
+        <div class="closing">
+          <div class="closing-heart">❤️</div>
+          <p class="closing-text" id="closing-text"></p>
+        </div>
+      </div>
+
+      <button class="btn-back" onclick="goBack()">← Back to gifts</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
